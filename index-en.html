@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en"><!-- English version -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NARIPRE Kentaro Nakaya | Japanese Narrator for Commercials, TV, Corporate Videos &amp; Events</title>
+<meta name="description" content="Kentaro Nakaya (NARIPRE), Japanese narrator with extensive credits in TV/web commercials, TV programs, corporate videos, exhibition presenting and ring announcing. Free estimates and consultations.">
+<style>
+  /* ============ 基本設定 ============ */
+  :root {
+    --bg: #ffffff;
+    --bg-2: #f7f5f2;
+    --card: #ffffff;
+    --card-hover: #faf8f5;
+    --line: #e6e2db;
+    --text: #23222a;
+    --muted: #7d7a72;
+    --orange: #e8762a;
+    --orange-strong: #cf6118;
+    --wine: #8e2f45;
+    --wine-deep: #6e2436;
+    --grad: linear-gradient(135deg, #e8762a 0%, #8e2f45 100%);
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(35, 34, 42, .10);
+    --banner-h: 78px;
+  }
+  @media (max-width: 820px) {
+    :root { --banner-h: 62px; }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--banner-h) + 80px); }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; }
+  a { color: inherit; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  section:nth-of-type(even) { background: var(--bg-2); }
+
+  /* セクション見出し */
+  .sec-head { margin-bottom: 48px; }
+  .sec-label {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: .25em;
+    color: var(--orange);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .sec-title {
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 800;
+    letter-spacing: .04em;
+    line-height: 1.4;
+  }
+  .sec-title::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-top: 14px;
+    border-radius: 2px;
+    background: var(--grad);
+  }
+  .sec-lead { color: #3f3d37; font-weight: 600; margin-top: 18px; max-width: 640px; }
+  .accent-wine { color: var(--wine); font-weight: 700; }
+  .accent-orange { color: var(--orange-strong); font-weight: 700; }
+  .accent-blue { color: #12245c; font-weight: 700; }
+  .nowrap-line { white-space: nowrap; font-size: min(15px, calc((100vw - 48px) / 41)); }
+  .nobr { white-space: nowrap; }
+  .hero-copy .accent-blue,
+  .hero-copy .accent-wine,
+  .hero-copy .accent-orange {
+    background: linear-gradient(transparent 62%, rgba(232, 118, 42, .35) 62%);
+  }
+
+  /* フェードイン */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* ボタン */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 30px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-primary {
+    background: var(--grad);
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(245, 136, 58, .35);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(245, 136, 58, .5); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--text);
+    border: 1.5px solid var(--line);
+  }
+  .btn-ghost:hover { border-color: var(--orange); color: var(--orange-strong); transform: translateY(-2px); }
+
+  /* ============ トップバナー ============ */
+  .top-banner {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 101;
+    height: var(--banner-h);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #1d1c23;
+    box-shadow: 0 4px 18px rgba(29, 28, 35, .35);
+  }
+  .top-banner::before {
+    content: "";
+    position: absolute;
+    inset: -80% -20%;
+    background:
+      radial-gradient(ellipse 28% 70% at 22% 50%, rgba(232, 118, 42, .55), transparent 70%),
+      radial-gradient(ellipse 28% 70% at 78% 50%, rgba(142, 47, 69, .7), transparent 70%);
+    animation: tbFloat 8s ease-in-out infinite alternate;
+  }
+  .top-banner::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    left: -180px;
+    width: 140px;
+    transform: skewX(-18deg);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .22), transparent);
+    animation: tbShine 4.5s ease-in-out infinite;
+  }
+  @keyframes tbFloat {
+    from { transform: translateX(-10%); }
+    to   { transform: translateX(10%); }
+  }
+  @keyframes tbShine {
+    0%        { left: -180px; }
+    55%, 100% { left: 110%; }
+  }
+  .tb-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #fff;
+    font-weight: 800;
+    font-size: clamp(19px, 3vw, 28px);
+    letter-spacing: .16em;
+    white-space: nowrap;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, .45);
+  }
+  .tb-play {
+    font-size: clamp(13px, 2vw, 18px);
+    color: var(--orange);
+    animation: tbPulse 1.8s ease-in-out infinite;
+  }
+  @keyframes tbPulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: .45; transform: scale(.82); }
+  }
+  .tb-brand { font-size: 1.12em; font-weight: 900; letter-spacing: .2em; }
+  .tb-brand .l-na { color: #ffffff; }
+  .tb-brand .l-ri { color: #e56a88; }
+  .tb-brand .l-pre { color: #ff8b3d; }
+  .tb-quote { font-size: 1.08em; font-weight: 900; color: #ff8b3d; }
+  .tb-text { text-align: center; }
+  .tb-q { display: inline-block; }
+  @media (max-width: 820px) {
+    .tb-inner { letter-spacing: .06em; gap: 10px; font-size: 15px; white-space: normal; line-height: 1.5; padding: 0 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .top-banner::before, .top-banner::after, .tb-play { animation: none; }
+  }
+
+  /* ============ ヘッダー ============ */
+  header {
+    position: fixed;
+    top: var(--banner-h); left: 0; right: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, .88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo {
+    font-weight: 800;
+    letter-spacing: .12em;
+    font-size: 17px;
+    text-decoration: none;
+  }
+  .logo .l-na { color: var(--text); }
+  .logo .l-ri { color: var(--wine); }
+  .logo .l-pre { color: var(--orange); }
+  nav.gnav { display: flex; align-items: center; gap: 8px; }
+  nav.gnav a {
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--muted);
+    transition: color .2s;
+  }
+  nav.gnav a:hover { color: var(--orange-strong); }
+  nav.gnav a.nav-tab {
+    --tab-color: var(--text);
+    color: var(--tab-color);
+    border: 1.5px solid var(--tab-color);
+    background: var(--bg);
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background .2s, color .2s;
+  }
+  nav.gnav a.nav-tab:hover { background: var(--tab-color); color: #fff; }
+  nav.gnav a.tab-na { --tab-color: #12245c; }
+  nav.gnav a.tab-ri { --tab-color: var(--wine); }
+  nav.gnav a.tab-pre { --tab-color: var(--orange-strong); }
+  nav.gnav a.lang-link { font-weight: 700; color: #55534c; transform: translateX(3em); }
+  nav.gnav a.lang-link:hover { color: var(--orange-strong); }
+  @media (max-width: 820px) {
+    nav.gnav a.lang-link { transform: none; }
+  }
+  @media (max-width: 1000px) {
+    nav.gnav { gap: 6px; }
+    nav.gnav a.nav-tab { padding: 6px 10px; font-size: 12.5px; }
+  }
+  .nav-cta {
+    background: var(--grad);
+    color: #fff !important;
+    padding: 9px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px; height: 40px;
+    position: relative;
+  }
+  .menu-btn span {
+    position: absolute;
+    left: 8px; right: 8px;
+    height: 2px;
+    background: var(--text);
+    transition: .3s;
+  }
+  .menu-btn span:nth-child(1) { top: 13px; }
+  .menu-btn span:nth-child(2) { top: 20px; }
+  .menu-btn span:nth-child(3) { top: 27px; }
+  .menu-btn.open span:nth-child(1) { top: 20px; transform: rotate(45deg); }
+  .menu-btn.open span:nth-child(2) { opacity: 0; }
+  .menu-btn.open span:nth-child(3) { top: 20px; transform: rotate(-45deg); }
+
+  @media (max-width: 820px) {
+    .menu-btn { display: block; }
+    nav.gnav {
+      position: fixed;
+      top: 64px; left: 0; right: 0;
+      flex-direction: column;
+      gap: 0;
+      background: rgba(255, 255, 255, .97);
+      border-bottom: none;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+    nav.gnav.open { max-height: 560px; border-bottom: 1px solid var(--line); }
+    nav.gnav a { padding: 16px 24px; width: 100%; text-align: center; font-size: 15px; }
+    nav.gnav a.nav-tab { width: auto; margin: 5px 20px; padding: 11px 16px; font-size: 15px; }
+    nav.gnav a.nav-tab:first-child { margin-top: 14px; }
+    .nav-cta { margin: 12px 24px 20px; width: calc(100% - 48px); justify-content: center; display: inline-flex; }
+  }
+
+  /* ============ ヒーロー ============ */
+  .hero {
+    padding: calc(var(--banner-h) + 150px) 0 90px;
+    background:
+      radial-gradient(ellipse 60% 50% at 85% 15%, rgba(142, 47, 69, .08), transparent),
+      radial-gradient(ellipse 50% 45% at 10% 85%, rgba(232, 118, 42, .07), transparent),
+      var(--bg);
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .hero-catch {
+    font-size: clamp(17px, 2.35vw, 29px);
+    font-weight: 900;
+    letter-spacing: .02em;
+    line-height: 1.5;
+    text-align: center;
+    text-wrap: balance;
+    margin-bottom: 56px;
+  }
+  .hero-catch .l-na { color: var(--text); }
+  .hero-catch .l-ri { color: var(--wine); }
+  .hero-catch .l-pre { color: var(--orange); }
+  .hero-catch .accent-wine, .hero-catch .accent-orange { font-weight: 900; }
+  .hero-sub {
+    color: var(--muted);
+    font-weight: 700;
+    letter-spacing: .2em;
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+  .hero-sub .s-na { color: #12245c; }
+  .hero-sub .s-ri { color: var(--wine); }
+  .hero-sub .s-pre { color: var(--orange); }
+  .hero-name {
+    font-size: clamp(40px, 6.5vw, 64px);
+    font-weight: 900;
+    letter-spacing: .08em;
+    line-height: 1.2;
+  }
+  .hero-name .en {
+    display: block;
+    font-size: clamp(15px, 2.2vw, 20px);
+    letter-spacing: .32em;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .hero-copy {
+    margin-top: 26px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 2.1;
+    color: #3f3d37;
+    max-width: 600px;
+  }
+  .hero-copy + .hero-copy { margin-top: 14px; }
+  .hero-copy strong {
+    background: linear-gradient(transparent 62%, rgba(232, 118, 42, .35) 62%);
+    font-weight: 800;
+    color: var(--text);
+  }
+  .hero-copy b { font-weight: 700; color: var(--text); }
+  .hero-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+  .hero-actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 16px; }
+  .sns-row { margin-top: 28px; display: flex; gap: 14px; align-items: center; }
+  .sns-row .label { font-size: 12px; letter-spacing: .15em; color: var(--muted); }
+  .sns-btn {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid var(--line);
+    transition: .2s;
+  }
+  .sns-btn:hover { border-color: var(--orange); background: rgba(245, 136, 58, .12); transform: translateY(-2px); }
+  .sns-btn svg { width: 19px; height: 19px; fill: var(--text); }
+
+  .hero-photo { position: relative; justify-self: center; }
+  .photo-frame {
+    width: min(320px, 70vw);
+    aspect-ratio: 4 / 5;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #f0eee9 0%, #e3e0da 100%);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .photo-frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(200deg, rgba(245,136,58,.14), transparent 45%);
+  }
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .photo-deco {
+    position: absolute;
+    width: 100%; height: 100%;
+    top: 18px; left: 18px;
+    border-radius: 20px;
+    background: var(--grad);
+    opacity: .55;
+    z-index: -1;
+  }
+  .avail-badge {
+    position: absolute;
+    top: -54px; right: 0;
+    z-index: 2;
+    background: var(--wine);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+  .avail-badge .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: #7ee787;
+    animation: pulse 1.6s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(126, 231, 135, .6); }
+    50% { box-shadow: 0 0 0 6px rgba(126, 231, 135, 0); }
+  }
+  @media (max-width: 820px) {
+    .hero { padding: calc(var(--banner-h) + 100px) 0 70px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 44px; }
+    .hero-photo { order: -1; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+  }
+
+  /* ============ 選ばれる理由 ============ */
+  .reason-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .reason-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 30px 24px;
+    transition: transform .25s ease, border-color .25s ease;
+  }
+  .reason-card:hover { transform: translateY(-5px); border-color: var(--orange); }
+  .reason-num {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .15em;
+    color: var(--orange);
+  }
+  .reason-icon {
+    width: 52px; height: 52px;
+    margin: 14px 0 16px;
+    border-radius: 12px;
+    background: rgba(245, 136, 58, .12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .reason-icon svg { width: 26px; height: 26px; stroke: var(--orange-strong); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .reason-card h3 { font-size: 17px; margin-bottom: 10px; line-height: 1.5; }
+  .reason-card p { font-size: 13.5px; color: var(--muted); }
+  @media (max-width: 960px) { .reason-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .reason-grid { grid-template-columns: 1fr; } }
+
+  /* ============ プロフィール ============ */
+  .profile-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .profile-photo {
+    aspect-ratio: 3 / 4;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #f0eee9, #e3e0da);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    position: sticky;
+    top: 90px;
+  }
+  .profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .profile-body h3 {
+    font-size: 20px;
+    margin: 28px 0 12px;
+    padding-left: 14px;
+    border-left: 4px solid var(--orange);
+    line-height: 1.5;
+  }
+  .profile-body h3:first-child { margin-top: 0; }
+  .profile-body p { color: #4c4a44; font-size: 15px; }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .tag {
+    font-size: 13px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(142, 47, 69, .45);
+    background: rgba(142, 47, 69, .08);
+    color: var(--wine-deep);
+  }
+  .cred-list { list-style: none; margin-top: 12px; }
+  .cred-list li {
+    padding: 10px 0 10px 28px;
+    border-bottom: 1px dashed var(--line);
+    font-size: 14.5px;
+    position: relative;
+    color: #55534c;
+  }
+  .cred-list li::before {
+    content: "";
+    position: absolute;
+    left: 4px; top: 20px;
+    width: 8px; height: 8px;
+    border-radius: 2px;
+    background: var(--grad);
+  }
+  @media (max-width: 820px) {
+    .profile-grid { grid-template-columns: 1fr; }
+    .profile-photo { position: static; max-width: 260px; margin: 0 auto; }
+  }
+
+  /* ============ 実績一覧 ============ */
+  .work-card.wide { grid-column: 1 / -1; }
+  .work-card.wide .work-list { columns: 3; column-gap: 28px; }
+  .work-card.wide .work-list li { break-inside: avoid; }
+  @media (max-width: 960px) { .work-card.wide .work-list { columns: 2; } }
+  @media (max-width: 540px) { .work-card.wide .work-list { columns: 1; } }
+  .sub-block { margin: 64px 0 28px; }
+  .sub-head {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: .04em;
+  }
+  .sub-head::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    margin-top: 10px;
+    border-radius: 2px;
+    background: var(--grad);
+  }
+  .genre-head {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 48px;
+    align-items: center;
+    margin-bottom: 48px;
+  }
+  .genre-head .sec-head { margin-bottom: 0; }
+  .genre-head.flip { grid-template-columns: 280px 1fr; }
+  .genre-head.flip .genre-photo { order: -1; }
+  .genre-photo {
+    aspect-ratio: 3 / 4;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #f0eee9, #e3e0da);
+    border: 1px solid var(--line);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .genre-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+  }
+  .genre-photo.photo-full { aspect-ratio: 1650 / 2004; }
+  @media (max-width: 820px) {
+    .genre-head, .genre-head.flip { grid-template-columns: 1fr; gap: 28px; }
+    .genre-head.flip .genre-photo { order: 0; }
+    .genre-photo { max-width: 280px; margin: 0 auto; }
+  }
+  .works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .work-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+    transition: transform .25s, border-color .25s, opacity .3s;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .work-card:hover { transform: translateY(-4px); border-color: var(--wine); }
+  .work-card.hidden { display: none; }
+  .work-meta { display: flex; justify-content: space-between; align-items: center; }
+  .work-year { font-size: 13px; color: var(--muted); letter-spacing: .08em; }
+  .work-cat {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: rgba(245, 136, 58, .14);
+    color: var(--orange-strong);
+  }
+  .work-card h3 { font-size: 16px; line-height: 1.55; }
+  .work-role { font-size: 13.5px; color: var(--muted); }
+  .work-list { list-style: none; margin-top: 4px; }
+  .work-list li {
+    font-size: 13.5px;
+    color: #55534c;
+    padding: 5px 0 5px 16px;
+    position: relative;
+    line-height: 1.6;
+  }
+  .work-list li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 13px;
+    width: 6px; height: 6px;
+    border-radius: 2px;
+    background: var(--grad);
+  }
+  .work-etc { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+  @media (max-width: 960px) { .works-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .works-grid { grid-template-columns: 1fr; } }
+
+  /* ============ デモ ============ */
+  .demo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .demo-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform .25s, border-color .25s;
+    display: flex;
+    flex-direction: column;
+  }
+  .demo-card:hover { transform: translateY(-4px); border-color: var(--orange); }
+  .demo-thumb {
+    height: 110px;
+    background: linear-gradient(135deg, rgba(245,136,58,.25), rgba(142,47,69,.4)), var(--bg-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+  .demo-thumb .bar {
+    width: 5px;
+    border-radius: 3px;
+    background: var(--orange-strong);
+    opacity: .85;
+    animation: eq 1.1s ease-in-out infinite alternate;
+  }
+  .demo-thumb .bar:nth-child(1) { height: 22px; animation-delay: 0s; }
+  .demo-thumb .bar:nth-child(2) { height: 40px; animation-delay: .15s; }
+  .demo-thumb .bar:nth-child(3) { height: 30px; animation-delay: .3s; }
+  .demo-thumb .bar:nth-child(4) { height: 48px; animation-delay: .45s; }
+  .demo-thumb .bar:nth-child(5) { height: 26px; animation-delay: .6s; }
+  @keyframes eq { from { transform: scaleY(.5); } to { transform: scaleY(1.15); } }
+  .demo-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .demo-body h3 { font-size: 16px; line-height: 1.5; }
+  .demo-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .demo-tag {
+    font-size: 11.5px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+  }
+  .demo-desc { font-size: 13px; color: var(--muted); flex: 1; }
+  .demo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 11px 18px;
+    border-radius: 999px;
+    border: 1.5px solid var(--orange);
+    color: var(--orange-strong);
+    transition: .2s;
+  }
+  .demo-link:hover { background: var(--orange); color: #fff; }
+  .demo-link svg { width: 15px; height: 15px; fill: currentColor; }
+  .demo-body audio { width: 100%; height: 40px; margin-top: 2px; }
+  .demo-grid.chara-grid { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 960px) { .demo-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .demo-grid { grid-template-columns: 1fr; } }
+
+  /* ============ お問い合わせ ============ */
+  .contact-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .contact-info .promise {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--orange);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-top: 24px;
+  }
+  .contact-info .promise h4 { font-size: 15px; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .contact-info .promise p { font-size: 13.5px; color: var(--muted); }
+  .contact-info .promise .dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: #7ee787;
+    animation: pulse 1.6s infinite;
+    flex-shrink: 0;
+  }
+  .mail-direct { margin-top: 28px; }
+  .mail-direct .btn { width: 100%; justify-content: center; }
+  .contact-form {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .form-row { display: flex; flex-direction: column; gap: 7px; }
+  .form-row label { font-size: 13.5px; font-weight: 700; }
+  .form-row label .req {
+    font-size: 10.5px;
+    background: var(--wine);
+    color: #fff;
+    border-radius: 4px;
+    padding: 2px 7px;
+    margin-left: 8px;
+    vertical-align: 2px;
+  }
+  .form-row input,
+  .form-row select,
+  .form-row textarea {
+    background: var(--bg);
+    border: 1.5px solid var(--line);
+    border-radius: 9px;
+    padding: 12px 14px;
+    color: var(--text);
+    font-size: 15px;
+    font-family: inherit;
+    transition: border-color .2s;
+  }
+  .form-row input:focus,
+  .form-row select:focus,
+  .form-row textarea:focus { outline: none; border-color: var(--orange); }
+  .form-row textarea { resize: vertical; min-height: 120px; }
+  .form-note { font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 820px) {
+    .contact-wrap { grid-template-columns: 1fr; }
+    .contact-form { padding: 26px 20px; }
+  }
+
+  /* ============ フッター ============ */
+  footer {
+    background: #f2f0ec;
+    border-top: 1px solid var(--line);
+    padding: 44px 0;
+    text-align: center;
+  }
+  footer .logo { font-size: 16px; }
+  footer .sns-row { justify-content: center; margin-top: 18px; }
+  footer small { display: block; margin-top: 22px; color: var(--muted); font-size: 12px; letter-spacing: .05em; }
+
+  /* トップへ戻る */
+  .to-top {
+    position: fixed;
+    right: 22px; bottom: 22px;
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: var(--grad);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s, transform .3s;
+    transform: translateY(10px);
+    z-index: 90;
+  }
+  .to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- ============ トップバナー ============ -->
+<div class="top-banner">
+  <div class="tb-inner">
+    <span class="tb-play">▶</span>
+    <span class="tb-text"><span class="tb-q">I'll make them say,</span> <span class="tb-q"><span class="tb-quote">“I want to work with you!”</span></span></span>
+  </div>
+</div>
+
+<!-- ============ ヘッダー ============ -->
+<header>
+  <div class="header-inner">
+    <a href="#top" class="logo"><span class="l-na">NA</span><span class="l-ri">RI</span><span class="l-pre">PRE</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="gnav" id="gnav">
+      <a href="#reason" class="nav-tab">Why Choose Me</a>
+      <a href="#profile" class="nav-tab">Profile</a>
+      <a href="#narrator" class="nav-tab tab-na">Narrator</a>
+      <a href="#ring" class="nav-tab tab-ri">Ring Announcer</a>
+      <a href="#presenter" class="nav-tab tab-pre">Presenter</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="index.html" class="lang-link">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ ヒーロー ============ -->
+<section class="hero" id="top">
+  <div class="container">
+    <p class="hero-catch">&ldquo;Solving your <span class="accent-wine">worries &amp; challenges</span> with <span class="accent-orange">3 professional skills</span>&rdquo;</p>
+  </div>
+  <div class="container hero-grid">
+    <div>
+      <p class="hero-sub"><span class="s-na">NARRATOR</span> / <span class="s-ri">RING ANNOUNCER</span> / <span class="s-pre">PRESENTER</span></p>
+      <h1 class="hero-name">
+        Kentaro Nakaya
+      </h1>
+      <p class="hero-copy">Every job starts with solid fundamentals and thorough preparation. On top of that, communication and on-site adaptability make the real difference &mdash; and experience is what sharpens them.<br>The three fields where I can help you &mdash; <span class="accent-blue">narrator</span>, <span class="accent-wine">ring announcer</span> and <span class="accent-orange">presenter</span> &mdash; are all ones I have known on the front lines for years, delivering professional work that clients rate highly. <strong>They are my pillars and my greatest strengths.</strong> Corporations, public institutions, production companies &mdash;<br><strong>I look forward to becoming your strength, too.</strong> Please feel free to get in touch.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Discuss Your Project</a>
+        <a href="#demo" class="btn btn-ghost">Listen to Demos</a>
+      </div>
+      <div class="sns-row">
+        <span class="label">FOLLOW</span>
+        <a class="sns-btn" href="https://x.com/kentaronarrator?s=11" target="_blank" rel="noopener" aria-label="X (formerly Twitter)">
+          <svg viewBox="0 0 24 24"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+        </a>
+        <a class="sns-btn" href="https://www.instagram.com/boo.nakaya.98?igsh=cmtpMWNobWxrOGR3&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg>
+        </a>
+        <a class="sns-btn" href="https://www.facebook.com/share/1Cv9yTrsdr/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.026 1.791-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.931-1.956 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="avail-badge"><span class="dot"></span>Accepting bookings &mdash; July 2026</div>
+      <div class="photo-deco"></div>
+      <div class="photo-frame">
+        <img src="photo_nakaya_1.jpg" alt="Kentaro Nakaya, Japanese narrator">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 選ばれる理由 ============ -->
+<section id="reason">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">REASON</span>
+      <h2 class="sec-title">Why Choose Me</h2>
+      <p class="sec-lead">A voice trusted for many years &mdash; one that <span class="accent-wine">keeps being heard across the media</span>. Meticulous preparation without complacency, and on-site adaptability built on communication. On top of that, a support system ready to answer <span class="accent-orange">whatever is troubling you</span>.</p>
+    </div>
+    <div class="reason-grid">
+      <div class="reason-card reveal">
+        <span class="reason-num">REASON 01</span>
+        <div class="reason-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>Replies within 24 hours<br>Smooth communication</h3>
+        <p>Inquiries and revision requests are answered within 24 hours (weekdays) as a rule. Your project never stalls.</p>
+      </div>
+      <div class="reason-card reveal">
+        <span class="reason-num">REASON 02</span>
+        <div class="reason-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2 15 8.5l7 .8-5.2 4.7 1.5 6.9L12 17.5 5.7 20.9l1.5-6.9L2 9.3l7-.8z"/></svg>
+        </div>
+        <h3>Trusted by government<br>and major companies</h3>
+        <p>Extensive work with government agencies and major corporations in commercials, TV programs and corporate videos.</p>
+      </div>
+      <div class="reason-card reveal">
+        <span class="reason-num">REASON 03</span>
+        <div class="reason-icon">
+          <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="10" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg>
+        </div>
+        <h3>Studio &amp; home recording<br>On-stage events too</h3>
+        <p>Available for both studio and home-studio recording. Also experienced on site as an exhibition presenter, MC, and ring announcer for combat sports events.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ プロフィール ============ -->
+<section id="profile">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">PROFILE</span>
+      <h2 class="sec-title">Profile</h2>
+    </div>
+    <div class="profile-grid">
+      <div class="profile-photo reveal">
+        <img src="photo_nakaya_2.jpg" alt="Kentaro Nakaya, profile photo in a suit" loading="lazy">
+      </div>
+      <div class="profile-body reveal">
+        <h3>Kentaro Nakaya</h3>
+        <p>
+          Kentaro Nakaya began his career in 1998 and has worked freelance since 2011.
+          From TV commercials for Setagaya Shizen Shokuhin and Sega Sammy Holdings, web commercials for JCB and Yahoo! Shopping, TV program narration, and videos for government agencies and major corporations,
+          to exhibition presenting, MC work and ring announcing at combat sports events &mdash; he delivers a voice that truly reaches people, both in the studio and on site.
+          With the motto &ldquo;grasp the intent of the script and leave a lasting impression on the listener,&rdquo; he covers everything from calm, composed tones to high-energy hype.
+        </p>
+        <h3>Specialties</h3>
+        <div class="tag-list">
+          <span class="tag">Commercials (TV &amp; Web)</span>
+          <span class="tag">TV Program Narration</span>
+          <span class="tag">Corporate &amp; Government Videos</span>
+          <span class="tag">Exhibition Presenter &amp; MC</span>
+          <span class="tag">Ring Announcer</span>
+        </div>
+        <h3>Career &amp; Activities</h3>
+        <ul class="cred-list">
+          <li>Trained at Haikyo Voice Actors Studio (17th class); worked with Ken-Yu Office and CUVE before going freelance in 2011</li>
+          <li>Instructor at DA-Academy since 2022, training the next generation</li>
+          <li>Business partnership with INSPION Agency since 2024</li>
+          <li>Delivery formats: WAV / MP3, or any format you specify</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NARRATOR ============ -->
+<section id="narrator">
+  <div class="container">
+    <div class="genre-head">
+      <div class="sec-head reveal">
+        <span class="sec-label">NARRATOR</span>
+        <h2 class="sec-title">Narrator</h2>
+        <p class="sec-lead">Narration that reveals <span class="accent-wine">the scenery beyond the screen</span>.<br>From commercials and TV programs to corporate and government videos &mdash; <span class="accent-orange">delivering your message through voice</span>.</p>
+      </div>
+      <div class="genre-photo reveal">
+        <img src="ナレーター.jpg" alt="Kentaro Nakaya recording narration in a studio" loading="lazy">
+      </div>
+    </div>
+    <div class="works-grid">
+      <div class="work-card reveal">
+        <div class="work-meta"><h3>Commercials</h3><span class="work-cat">Narration</span></div>
+        <ul class="work-list">
+          <li>Setagaya Shizen Shokuhin (TV)</li>
+          <li>Sega Sammy Holdings (TV)</li>
+          <li>JCB (Web)</li>
+          <li>Yahoo! Shopping (Web)</li>
+          <li>Taiju Kogyo (Web)</li>
+        </ul>
+        <p class="work-etc">and many more</p>
+      </div>
+      <div class="work-card reveal">
+        <div class="work-meta"><h3>TV Programs</h3><span class="work-cat">Narration</span></div>
+        <ul class="work-list">
+          <li>TV Tokyo &ldquo;Yu-Gi-Oh! SEVENS Special&rdquo;</li>
+          <li>TV Tokyo &ldquo;Queen of Blogs&rdquo;</li>
+          <li>TVK 40th Anniversary Program</li>
+          <li>BS Asahi &ldquo;Karadasu&rdquo;</li>
+          <li>TV Saitama, Kickboxer Shiro series</li>
+        </ul>
+        <p class="work-etc">and many more</p>
+      </div>
+      <div class="work-card reveal">
+        <div class="work-meta"><h3>Corporate &amp; Government Videos</h3><span class="work-cat">Narration</span></div>
+        <ul class="work-list">
+          <li>Johnson &amp; Johnson</li>
+          <li>Ministry of Internal Affairs and Communications</li>
+          <li>Dai Nippon Printing</li>
+          <li>Nippon Express</li>
+        </ul>
+        <p class="work-etc">and many more</p>
+      </div>
+    </div>
+    <div class="sub-block reveal" id="demo">
+      <h3 class="sub-head">Demo Audio</h3>
+      <p class="sec-lead">Listen to voice samples <span class="accent-orange">right here</span>.<br><span class="accent-wine">Test recordings</span> with your preferred tone and script are also available.</p>
+    </div>
+    <div class="demo-grid">
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Commercial | 15 sec</h3>
+          <div class="demo-tags"><span class="demo-tag"># Commercial</span><span class="demo-tag"># 15 sec</span><span class="demo-tag"># High energy</span></div>
+          <p class="demo-desc">An energetic, punchy commercial read with plenty of drive.</p>
+          <audio controls preload="metadata" src="【BGM有】中谷健太郎_CM_15秒_張り、テンション高め.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Commercial | Live Event</h3>
+          <div class="demo-tags"><span class="demo-tag"># Commercial</span><span class="demo-tag"># Announcement</span><span class="demo-tag"># Hype</span></div>
+          <p class="demo-desc">A hype read for event and live announcements that conveys the heat of the venue.</p>
+          <audio controls preload="metadata" src="【BGM有】中谷健太郎_CM_ライブ告知.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Commercial | Movie Collab (30 sec)</h3>
+          <div class="demo-tags"><span class="demo-tag"># Commercial</span><span class="demo-tag"># 30 sec</span><span class="demo-tag"># Announcement</span></div>
+          <p class="demo-desc">A radio-DJ style, upbeat read introducing a collaboration event.</p>
+          <audio controls preload="metadata" src="【BGM有】中谷健太郎_CM_映画コラボ告知_30秒.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Corporate Video | Documentary Style</h3>
+          <div class="demo-tags"><span class="demo-tag"># Corporate video</span><span class="demo-tag"># Calm</span><span class="demo-tag"># Documentary</span></div>
+          <p class="demo-desc">A calm, documentary-style narration suited to internal and corporate videos.</p>
+          <audio controls preload="metadata" src="【BGM有】中谷健太郎_インナー映像_落ち着いた,ドキュメンタリー調.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Info-Variety Show | Bright</h3>
+          <div class="demo-tags"><span class="demo-tag"># TV show</span><span class="demo-tag"># Info-variety</span><span class="demo-tag"># Bright</span></div>
+          <p class="demo-desc">A bright, upbeat narration for informational variety programs.</p>
+          <audio controls preload="metadata" src="【BGM有】情報バラエティ_明るめ_中谷健太郎.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>Sports Documentary | Opening</h3>
+          <div class="demo-tags"><span class="demo-tag"># TV show</span><span class="demo-tag"># Documentary</span><span class="demo-tag"># Opening</span></div>
+          <p class="demo-desc">An opening narration for a sports documentary program.</p>
+          <audio controls preload="metadata" src="【BGM有】中谷健太郎_スポーツドキュメンタリー_アバン_スタジオ.mp3"></audio>
+        </div>
+      </div>
+    </div>
+    <div class="sub-block reveal">
+      <h3 class="sub-head">Character Voices</h3>
+      <p class="sec-lead">Voice samples <span class="accent-wine">acting out characters</span> of different ages and roles.</p>
+    </div>
+    <div class="demo-grid chara-grid">
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>A young-aged Subordinate - Japanese - Serious, Sincere, and Smart</h3>
+          <div class="demo-tags"><span class="demo-tag"># Character</span><span class="demo-tag"># Young</span><span class="demo-tag"># Subordinate</span></div>
+          <p class="demo-desc">A character voice: a serious, sincere and smart young subordinate.</p>
+          <audio controls preload="metadata" src="キャラクター_中谷健太郎_30代_会社員_部下.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>A middle-aged Security Guard - Japanese - Trustworthy, Tender and Persuasive</h3>
+          <div class="demo-tags"><span class="demo-tag"># Character</span><span class="demo-tag"># Middle-aged</span><span class="demo-tag"># Security guard</span></div>
+          <p class="demo-desc">A character voice: a trustworthy, tender middle-aged security guard.</p>
+          <audio controls preload="metadata" src="キャラクター_中谷健太郎_40代_旅人.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>A middle-aged Manager - Japanese - Powerful, Confident and Passionate</h3>
+          <div class="demo-tags"><span class="demo-tag"># Character</span><span class="demo-tag"># Middle-aged</span><span class="demo-tag"># Manager</span></div>
+          <p class="demo-desc">A character voice: a powerful, confident middle-aged manager.</p>
+          <audio controls preload="metadata" src="キャラクター_中谷健太郎_50代_格闘技コーチ.mp3"></audio>
+        </div>
+      </div>
+      <div class="demo-card reveal">
+        <div class="demo-thumb"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+        <div class="demo-body">
+          <h3>The elderly Principal - Japanese - Warm, Sincere, and Gentle</h3>
+          <div class="demo-tags"><span class="demo-tag"># Character</span><span class="demo-tag"># Elderly</span><span class="demo-tag"># Principal</span></div>
+          <p class="demo-desc">A character voice: a warm, sincere and gentle elderly principal.</p>
+          <audio controls preload="metadata" src="キャラクター_中谷健太郎60代_校長先生.mp3"></audio>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RING ANNOUNCER ============ -->
+<section id="ring">
+  <div class="container">
+    <div class="genre-head flip">
+      <div class="sec-head reveal">
+        <span class="sec-label">RING ANNOUNCER</span>
+        <h2 class="sec-title">Ring Announcer</h2>
+        <p class="sec-lead">My creed: <span class="accent-wine">creating the atmosphere that showcases the battle about to unfold</span>.<br><span class="accent-orange">Calls that drive the crowd to fever pitch</span>, bringing color to combat sports events.</p>
+      </div>
+      <div class="genre-photo reveal">
+        <img src="リングアナ.jpeg" alt="Kentaro Nakaya in a tuxedo standing in front of the ring as a ring announcer" loading="lazy">
+      </div>
+    </div>
+    <div class="works-grid">
+      <div class="work-card wide reveal">
+        <div class="work-meta"><h3>Events</h3><span class="work-cat">Ring Announcer</span></div>
+        <ul class="work-list">
+          <li>KROSS×OVER</li>
+          <li>GRACHAN</li>
+          <li>Echigo Fujin Festival</li>
+          <li>BKG FIGHT</li>
+          <li>GROUNDSRAM</li>
+          <li>POUNDOUT</li>
+          <li>EXFIGHT</li>
+          <li>ZST</li>
+          <li>Ganryujima</li>
+          <li>HEAT</li>
+          <li>Ikkiuchi</li>
+        </ul>
+        <p class="work-etc">and many more</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRESENTER ============ -->
+<section id="presenter">
+  <div class="container">
+    <div class="genre-head">
+      <div class="sec-head reveal">
+        <span class="sec-label">PRESENTER</span>
+        <h2 class="sec-title">Presenter / MC</h2>
+        <p class="sec-lead">My creed: <span class="accent-wine">introducing products and services with genuine love</span>.<br>Available for everything <span class="accent-orange">from exhibition presentations to ceremonies and TV specials</span>.</p>
+      </div>
+      <div class="genre-photo photo-full reveal">
+        <img src="プレゼンター.jpeg" alt="Panel introducing Kentaro Nakaya as the main presenter of an exhibition" loading="lazy">
+      </div>
+    </div>
+    <div class="works-grid">
+      <div class="work-card wide reveal">
+        <div class="work-meta"><h3>Presenter</h3><span class="work-cat">Presenter / MC</span></div>
+        <ul class="work-list">
+          <li>JIJ</li>
+          <li>Nihon Purple</li>
+          <li>WingArc 1st</li>
+          <li>DoraEVER</li>
+          <li>LisB</li>
+          <li>CareerMam</li>
+          <li>Hokuriku Welding Festa</li>
+          <li>Shinwa Hashirimizu-so Completion Ceremony</li>
+          <li>Zaza City Hamamatsu Voice Actor Event</li>
+          <li>J:COM &ldquo;Jimotopi&rdquo; New Year Special</li>
+          <li>Zakku Dance Koshien</li>
+          <li>High School Baseball Pre-Tournament Special</li>
+        </ul>
+        <p class="work-etc">and many more</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ お問い合わせ ============ -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">CONTACT</span>
+      <h2 class="sec-title">Contact</h2>
+      <p class="sec-lead">Estimates and consultations are <span class="accent-orange">free</span>.<br>Feel free to reach out even if <span class="accent-wine">your script is not final or you just want a ballpark figure</span>.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <div class="promise">
+          <h4><span class="dot"></span>Current availability: accepting bookings</h4>
+          <p>New bookings are open for July 2026. Urgent projects are welcome &mdash; just ask.</p>
+        </div>
+        <div class="promise">
+          <h4>📩 Replies within 24 hours</h4>
+          <p>Inquiries are answered within 24 hours (weekdays) as a rule. Evening and weekend messages are welcome.</p>
+        </div>
+        <div class="promise">
+          <h4>🎙 Voice samples on request</h4>
+          <p>I can test-record part of your script so you can check the tone.</p>
+        </div>
+        <div class="mail-direct">
+          <a class="btn btn-primary" href="mailto:housetora@gmail.com?subject=Narration%20Inquiry">Email Me Directly</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <label for="fName">Name<span class="req">Required</span></label>
+          <input type="text" id="fName" required placeholder="e.g. John Smith">
+        </div>
+        <div class="form-row">
+          <label for="fCompany">Company / Organization</label>
+          <input type="text" id="fCompany" placeholder="e.g. ABC Inc., Production Dept.">
+        </div>
+        <div class="form-row">
+          <label for="fType">Type of Request<span class="req">Required</span></label>
+          <select id="fType" required>
+            <option value="">Please select</option>
+            <option>Commercial / Video Narration</option>
+            <option>Corporate Video / Company Profile</option>
+            <option>Exhibition / Event (video or on-site)</option>
+            <option>In-store Announcements / Voice Guidance</option>
+            <option>Other / I just want to talk first</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="fMsg">Message<span class="req">Required</span></label>
+          <textarea id="fMsg" required placeholder="Deadline, length, media, budget range &mdash; whatever you already know."></textarea>
+        </div>
+        <p class="form-note">* Pressing send will open your email app.</p>
+        <button type="submit" class="btn btn-primary" style="justify-content:center;">Send Inquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ フッター ============ -->
+<footer>
+  <div class="container">
+    <a href="#top" class="logo"><span class="l-na">NA</span><span class="l-ri">RI</span><span class="l-pre">PRE</span></a>
+    <div class="sns-row">
+      <a class="sns-btn" href="https://x.com/kentaronarrator?s=11" target="_blank" rel="noopener" aria-label="X (formerly Twitter)">
+        <svg viewBox="0 0 24 24"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+      </a>
+      <a class="sns-btn" href="https://www.instagram.com/boo.nakaya.98?igsh=cmtpMWNobWxrOGR3&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4Zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44Z"/></svg>
+      </a>
+      <a class="sns-btn" href="https://www.facebook.com/share/1Cv9yTrsdr/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.026 1.791-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.931-1.956 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+      </a>
+    </div>
+    <small>&copy; 2026 NARIPRE KENTARO NAKAYA. All Rights Reserved.</small>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script>
+  // ===== モバイルメニュー =====
+  const menuBtn = document.getElementById('menuBtn');
+  const gnav = document.getElementById('gnav');
+  menuBtn.addEventListener('click', () => {
+    menuBtn.classList.toggle('open');
+    gnav.classList.toggle('open');
+  });
+  gnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menuBtn.classList.remove('open');
+    gnav.classList.remove('open');
+  }));
+
+  // ===== スクロールフェードイン =====
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ===== 問い合わせフォーム（mailto 起動）=====
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('fName').value.trim();
+    const company = document.getElementById('fCompany').value.trim();
+    const type = document.getElementById('fType').value;
+    const msg = document.getElementById('fMsg').value.trim();
+    const subject = `[Inquiry] ${type} — ${name}`;
+    const body =
+      `Name: ${name}\n` +
+      `Company / Organization: ${company || '(not provided)'}\n` +
+      `Type of request: ${type}\n\n` +
+      `Message:\n${msg}\n`;
+    location.href = `mailto:housetora@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+
+  // ===== トップへ戻る =====
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 600);
+  });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+</body>
+</html>
