@@ -871,7 +871,7 @@
       </div>
     </div>
     <div class="hero-photo">
-      <div class="avail-badge"><span class="dot"></span>2026年7月 ご依頼受付中</div>
+      <div class="avail-badge"><span class="dot"></span><span class="avail-month">2026年8月</span> ご依頼受付中</div>
       <div class="photo-deco"></div>
       <div class="photo-frame">
         <img src="photo_nakaya_1.jpg" alt="ナレーター 中谷健太郎">
@@ -1191,7 +1191,7 @@
       <div class="contact-info reveal">
         <div class="promise">
           <h4><span class="dot"></span>現在の空き状況：ご依頼受付中</h4>
-          <p>2026年7月は新規のご依頼を受け付けています。お急ぎの案件もまずはご相談ください。</p>
+          <p><span class="avail-month">2026年8月</span>は新規のご依頼を受け付けています。お急ぎの案件もまずはご相談ください。</p>
         </div>
         <div class="promise">
           <h4>📩 24時間以内にご返信します</h4>
@@ -1303,6 +1303,19 @@
     toTop.classList.toggle('show', window.scrollY > 600);
   });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ===== 受付月の自動更新（毎月20日を過ぎたら翌月表示に切り替え）=====
+  (function () {
+    const jstNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+    let year = jstNow.getFullYear();
+    let month = jstNow.getMonth(); // 0-11（当月）
+    if (jstNow.getDate() >= 20) {
+      month += 1;
+      if (month > 11) { month = 0; year += 1; }
+    }
+    const label = `${year}年${month + 1}月`;
+    document.querySelectorAll('.avail-month').forEach(el => { el.textContent = label; });
+  })();
 </script>
 </body>
 </html>

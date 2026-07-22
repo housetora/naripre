@@ -870,7 +870,7 @@
       </div>
     </div>
     <div class="hero-photo">
-      <div class="avail-badge"><span class="dot"></span>Accepting bookings &mdash; July 2026</div>
+      <div class="avail-badge"><span class="dot"></span>Accepting bookings &mdash; <span class="avail-month">August 2026</span></div>
       <div class="photo-deco"></div>
       <div class="photo-frame">
         <img src="photo_nakaya_1.jpg" alt="Kentaro Nakaya, Japanese narrator">
@@ -1190,7 +1190,7 @@
       <div class="contact-info reveal">
         <div class="promise">
           <h4><span class="dot"></span>Current availability: accepting bookings</h4>
-          <p>New bookings are open for July 2026. Urgent projects are welcome &mdash; just ask.</p>
+          <p>New bookings are open for <span class="avail-month">August 2026</span>. Urgent projects are welcome &mdash; just ask.</p>
         </div>
         <div class="promise">
           <h4>📩 Replies within 24 hours</h4>
@@ -1302,6 +1302,20 @@
     toTop.classList.toggle('show', window.scrollY > 600);
   });
   toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ===== Auto-update availability month (rolls to next month after the 20th, JST) =====
+  (function () {
+    const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    const jstNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+    let year = jstNow.getFullYear();
+    let month = jstNow.getMonth(); // 0-11 (current month)
+    if (jstNow.getDate() >= 20) {
+      month += 1;
+      if (month > 11) { month = 0; year += 1; }
+    }
+    const label = `${monthNames[month]} ${year}`;
+    document.querySelectorAll('.avail-month').forEach(el => { el.textContent = label; });
+  })();
 </script>
 </body>
 </html>
