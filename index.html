@@ -72,6 +72,9 @@
   .accent-orange { color: var(--orange-strong); font-weight: 700; }
   .accent-blue { color: #12245c; font-weight: 700; }
   .nowrap-line { white-space: nowrap; font-size: min(15px, calc((100vw - 48px) / 41)); }
+  @media (max-width: 820px) {
+    .nowrap-line { white-space: normal; font-size: inherit; }
+  }
   .nobr { white-space: nowrap; }
   .hero-copy .accent-blue,
   .hero-copy .accent-wine,
